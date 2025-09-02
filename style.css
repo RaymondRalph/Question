@@ -1,0 +1,25 @@
+.centerit {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    background-color: rgb(71, 177, 71);
+    border: none;
+    padding: 15px 20px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: rgb(23, 168, 23);
+}
+
+input {
+    font-size: 15px;
+    border: 2px solid black;
+    padding: 15px 20px;
+}

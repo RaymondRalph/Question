@@ -1,6 +1,6 @@
 function answer() {
     let userAnswer = document.getElementById("enterit").value.trim().toLowerCase();
-    let correctAnswer = ["past", "before"]
+    let correctAnswer = ["freedom"]
     let corrects = "It is the correct answer";
     let wrongs = "It is the wrong answer";
 
